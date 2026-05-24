@@ -1,0 +1,20 @@
+# Inti
+pandas>=2.0
+openpyxl>=3.1
+tqdm>=4.66
+requests>=2.31
+python-dateutil>=2.8
+
+# YouTube
+yt-dlp>=2024.04
+youtube-comment-downloader>=0.1.76
+
+# Dataset publik (fallback)
+beautifulsoup4>=4.12
+lxml>=4.9
+
+# Screenshot bukti observasi
+playwright>=1.42
+
+# Generator jawaban DOCX
+python-docx>=1.1

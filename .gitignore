@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+venv/
+env/
+.venv/
+
+# Data output (regenerable)
+*.xlsx
+*.csv
+screenshots/
+observasi_log*.csv
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Playwright cache
+.playwright/
+playwright-report/
+
+# Secrets
+.env
+.env.local
+*.key
